@@ -1,0 +1,6 @@
+{
+  "name": "A+ 10 Star Painting & Kitchen Cabinets",
+  "description": "Premium luxury residential painting and kitchen cabinetry restoration website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
